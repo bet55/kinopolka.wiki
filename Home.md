@@ -1,4 +1,4 @@
 Привет, это вики Кинополки, где вы можете найти всю необходимую информацию о проекте.
 * [Что за Кинополка такая?](https://github.com/bet55/kinopolka/wiki/Наше-видение-проекта)
-* [Общие сведения](https://github.com/bet55/kinopolka/wiki/Как-развернуть)
+* [Общие сведения](https://github.com/bet55/kinopolka/wiki/Общая-информация)
 * [Как ее развернуть?](https://github.com/bet55/kinopolka/wiki/Как-развернуть)
